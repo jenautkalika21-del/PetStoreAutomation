@@ -1,0 +1,77 @@
+20:32:05.105 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\eclipseworkspace-2\PetStoreAutomation\testng.xml"
+20:32:05.503 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipseworkspace-2\PetStoreAutomation\testng.xml
+
+20:32:06.156 [main] INFO  api.test.UserTests - ******* Creating User **********
+20:32:10.758 [main] INFO  api.test.UserTests - ******* User is  created**********
+20:32:10.787 [main] INFO  api.test.UserTests - ******* Reading User Info**********
+20:32:12.413 [main] INFO  api.test.UserTests - ******* User Info is displayed **********
+20:32:12.441 [main] INFO  api.test.UserTests - ******* Updating User **********
+20:32:14.009 [main] INFO  api.test.UserTests - ******* User is updated**********
+20:33:11.209 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\eclipseworkspace-2\PetStoreAutomation\testng.xml"
+20:33:11.535 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipseworkspace-2\PetStoreAutomation\testng.xml
+
+20:33:12.121 [main] INFO  api.test.UserTests - ******* Creating User **********
+20:33:16.305 [main] INFO  api.test.UserTests - ******* User is  created**********
+20:33:16.327 [main] INFO  api.test.UserTests - ******* Reading User Info**********
+20:33:18.014 [main] INFO  api.test.UserTests - ******* User Info is displayed **********
+20:33:18.036 [main] INFO  api.test.UserTests - ******* Updating User **********
+20:33:19.652 [main] INFO  api.test.UserTests - ******* User is updated**********
+20:33:21.219 [main] INFO  api.test.UserTests - ******* Deleting User **********
+20:33:22.591 [main] INFO  api.test.UserTests - ******* User Deleted **********
+11:23:50.291 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\eclipseworkspace-2\PetStoreAutomation\testng.xml"
+11:23:50.591 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipseworkspace-2\PetStoreAutomation\testng.xml
+
+11:23:51.141 [main] INFO  api.test.UserTests2 - ******* Creating User **********
+11:24:35.359 [main] INFO  api.test.UserTests2 - ******* User is  created**********
+11:24:35.379 [main] INFO  api.test.UserTests2 - ******* Reading User Info**********
+11:28:03.466 [main] INFO  api.test.UserTests2 - ******* Updating User **********
+11:28:03.492 [main] INFO  api.test.UserTests2 - ******* Deleting User **********
+11:29:45.132 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\eclipseworkspace-2\PetStoreAutomation\testng.xml"
+11:29:45.354 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipseworkspace-2\PetStoreAutomation\testng.xml
+
+11:29:45.729 [main] INFO  api.test.UserTests2 - ******* Creating User from Usertests-2 **********
+11:29:58.338 [main] INFO  api.test.UserTests2 - ******* Reading User Info from Usertests-2**********
+11:29:58.388 [main] INFO  api.test.UserTests2 - ******* Updating User from Usertests-2**********
+11:29:58.417 [main] INFO  api.test.UserTests2 - ******* Deleting User from Usertests-2**********
+13:14:42.849 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\eclipseworkspace-2\PetStoreAutomation\testng.xml"
+13:14:43.207 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipseworkspace-2\PetStoreAutomation\testng.xml
+
+13:14:43.788 [main] INFO  api.test.UserTests2 - ******* Creating User from Usertests-2 **********
+13:14:45.780 [main] INFO  api.test.UserTests2 - ******* Reading User Info from Usertests-2**********
+13:14:45.857 [main] INFO  api.test.UserTests2 - ******* Updating User from Usertests-2**********
+13:14:45.893 [main] INFO  api.test.UserTests2 - ******* Deleting User from Usertests-2**********
+15:32:06.330 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\eclipseworkspace-2\PetStoreAutomation\testng.xml"
+15:32:06.762 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\eclipseworkspace-2\PetStoreAutomation\testng.xml
+
+15:32:07.422 [main] INFO  api.test.UserTests2 - ******* Creating User from Usertests-2 **********
+15:32:12.252 [main] INFO  api.test.UserTests2 - ******* User is  created from Usertests-2**********
+15:32:12.282 [main] INFO  api.test.UserTests2 - ******* Reading User Info from Usertests-2**********
+15:32:13.880 [main] INFO  api.test.UserTests2 - ******* User Info is displayed from Usertests-2**********
+15:32:13.899 [main] INFO  api.test.UserTests2 - ******* Updating User from Usertests-2**********
+15:32:15.412 [main] INFO  api.test.UserTests2 - ******* User is updated from Usertests-2**********
+15:32:16.896 [main] INFO  api.test.UserTests2 - ******* Deleting User from Usertests-2**********
+15:32:18.458 [main] INFO  api.test.UserTests2 - ******* User Deleted from Usertests-2**********
+15:58:35.982 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\eclipseworkspace-2\PetStoreAutomation\testng.xml"
+15:58:36.926 [main] INFO  api.test.UserTests2 - ******* Creating User from Usertests-2 **********
+15:58:41.422 [main] INFO  api.test.UserTests2 - ******* User is  created from Usertests-2**********
+15:58:41.442 [main] INFO  api.test.UserTests2 - ******* Reading User Info from Usertests-2**********
+15:58:44.082 [main] INFO  api.test.UserTests2 - ******* User Info is displayed from Usertests-2**********
+15:58:44.086 [main] INFO  api.test.UserTests2 - ******* Updating User from Usertests-2**********
+15:58:45.719 [main] INFO  api.test.UserTests2 - ******* User is updated from Usertests-2**********
+15:58:47.363 [main] INFO  api.test.UserTests2 - ******* Deleting User from Usertests-2**********
+15:58:48.993 [main] INFO  api.test.UserTests2 - ******* User Deleted from Usertests-2**********
+16:32:39.961 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\eclipseworkspace-2\PetStoreAutomation\testng.xml"
+16:32:41.046 [main] INFO  api.test.UserTests2 - ******* Creating User from Usertests-2 **********
+16:32:45.960 [main] INFO  api.test.UserTests2 - ******* User is  created from Usertests-2**********
+16:32:45.989 [main] INFO  api.test.UserTests2 - ******* Reading User Info from Usertests-2**********
+16:32:47.613 [main] INFO  api.test.UserTests2 - ******* User Info is displayed from Usertests-2**********
+16:32:47.622 [main] INFO  api.test.UserTests2 - ******* Updating User from Usertests-2**********
+16:32:49.249 [main] INFO  api.test.UserTests2 - ******* User is updated from Usertests-2**********
+16:32:50.787 [main] INFO  api.test.UserTests2 - ******* Deleting User from Usertests-2**********
+16:32:52.934 [main] INFO  api.test.UserTests2 - ******* User Deleted from Usertests-2**********
